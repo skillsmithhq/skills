@@ -1,6 +1,6 @@
 # Skills index
 
-112 skills in 12 categories. Each links to its `SKILL.md`. **For** lists who the skill is most useful to (Developer, Tester, Reviewer, Tech Lead, Manager) and which part of the stack it applies to (Backend, Frontend, DevOps, or Any stack).
+117 skills in 13 categories. Each links to its `SKILL.md`. **For** lists who the skill is most useful to (Developer, Tester, Reviewer, Tech Lead, Manager) and which part of the stack it applies to (Backend, Frontend, DevOps, or Any stack).
 
 The 17 Business Intelligence skills are listed separately in the README's Business Intelligence section.
 
@@ -175,3 +175,13 @@ The 17 Business Intelligence skills are listed separately in the README's Busine
 | [`jira-sprint-hygiene-check`](skills/jira-sprint-hygiene-check/SKILL.md) | Audit a sprint/board for hygiene issues — tickets with no acceptance criteria, no estimate, or stale in "In Progress" — as a board-level check distinct from reviewing one ticket at a time. | Tech Lead, Manager · Any stack |
 | [`jira-test-scenarios`](skills/jira-test-scenarios/SKILL.md) | Read a Jira ticket in full — description, acceptance criteria, every comment, linked tickets, and the epic — and write test scenarios and step-by-step test cases for testers, covering the happy path, negative paths, edge and boundary cases, and decisions that were only made in comments. | Tester, Developer, Tech Lead · Any stack |
 | [`saas-builder`](skills/saas-builder/SKILL.md) | One entry point that takes a SaaS product from idea to a deployed, tested and maintained product with a team of specialist sub-agents (research, spec, UX, architecture, build, testing, CI/CD, budget, marketing, maintenance, a scoped pen test, review), approval gates between stages, and free hosting by default. | Developer, Tech Lead, Manager · Any stack |
+
+## Publishing (5)
+
+| Skill | What it does | For |
+|---|---|---|
+| [`kdp-niche-research`](skills/kdp-niche-research/SKILL.md) | Research which book to publish next on Amazon KDP: demand and competition evidence, royalty per marketplace after printing cost, current KDP rules and risks, and series fit, ending in one recommended book with full specs. | Manager · Any stack |
+| [`kids-activity-pages`](skills/kids-activity-pages/SKILL.md) | Generate original activity pages for children's print books in code (mazes with open ends, letter and finger tracing, paths, dot-to-dot, size comparisons, cut-and-paste) with rules that keep them usable by small children and printable. | Developer · Any stack |
+| [`kdp-cover-wrap`](skills/kdp-cover-wrap/SKILL.md) | Work out a KDP paperback or hardcover full-wrap cover (total size, spine, folds, hinges, safe zones, barcode box) and draw the zones over an existing cover to check placement. | Developer, Reviewer · Any stack |
+| [`kdp-print-preflight`](skills/kdp-print-preflight/SKILL.md) | Check a KDP print book's interior and cover PDFs before upload: page size and bleed, page count, embedded fonts, margins and gutter, image resolution, cover size, spine and hinge clearance, barcode area. | Developer, Tester, Reviewer · Any stack |
+| [`print-book-qa-review`](skills/print-book-qa-review/SKILL.md) | Read-only review of every interior page and the cover by two separate reviewers: collisions, centring, empty space, art defects, facts that disagree, misleading promises and print rules, with page-level fixes. | Tester, Reviewer · Any stack |
