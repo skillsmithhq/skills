@@ -27,6 +27,18 @@ A KDP cover is one PDF: back, spine and front side by side, with bleed (paperbac
 4. **Check the built cover:** `python3 scripts/cover_dims.py ... --overlay cover.pdf --out guides.png`. This draws the folds, hinges, safe lines and barcode box over a render of the cover. Look at it, and also run `kdp-print-preflight` if it's installed.
 5. **When the page count changes**, recompute and rebuild the cover. The spine width and total width change with every page.
 
+## Lessons from past runs
+
+This skill keeps a short notes file so it doesn't repeat a mistake: `~/.claude/skill-lessons/kdp-cover-wrap.md` (on Windows, `%USERPROFILE%\.claude\skill-lessons\kdp-cover-wrap.md`). It lives outside the skill folder, so reinstalling or updating the skill keeps it.
+
+- **If the file can't be read or written** because the agent may only touch the project folder, say so once and tell the user how to allow that folder (in Claude Code: `/add-dir ~/.claude/skill-lessons`, or a permission rule in settings). Then carry on without lessons; never claim they were applied.
+- **At the start,** read the file if it exists and apply its lessons. A lesson never overrides the bundled scripts, KDP's current help pages or the user. If one conflicts with them, say so and remove it.
+- **At the end,** add a lesson only when something taught a rule for future books: the user corrected the result, KDP rejected or flagged something this skill missed, or a printed proof showed a problem. Write one dated line with what happened and what to check next time, for example: `2026-12-05: user's layout tool exports covers at 72 DPI by default; ask about export settings before overlaying.`
+- Don't save facts about one book (title, page count, file paths), personal details, or anything the user hasn't confirmed. Those belong in the project's own notes.
+- Keep the file under 30 lines. Merge similar lessons, and replace a lesson when a newer one contradicts it.
+- Ask before creating the file the first time. After that, tell the user in one line whenever a lesson is added or removed.
+- If a lesson would help every user of this skill (a KDP rule it doesn't know), suggest proposing it as a change to the skill itself.
+
 ## Inputs
 
 - `format`, `trim`, `pages`, `paper`.

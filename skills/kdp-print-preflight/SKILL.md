@@ -22,6 +22,18 @@ KDP rejects files late in the upload flow, or prints them with problems it doesn
    - Order a printed proof, especially for colour books.
    - Re-read the KDP content and AI-disclosure questions.
 
+## Lessons from past runs
+
+This skill keeps a short notes file so it doesn't repeat a mistake: `~/.claude/skill-lessons/kdp-print-preflight.md` (on Windows, `%USERPROFILE%\.claude\skill-lessons\kdp-print-preflight.md`). It lives outside the skill folder, so reinstalling or updating the skill keeps it.
+
+- **If the file can't be read or written** because the agent may only touch the project folder, say so once and tell the user how to allow that folder (in Claude Code: `/add-dir ~/.claude/skill-lessons`, or a permission rule in settings). Then carry on without lessons; never claim they were applied.
+- **At the start,** read the file if it exists and apply its lessons. A lesson never overrides the bundled scripts, KDP's current help pages or the user. If one conflicts with them, say so and remove it.
+- **At the end,** add a lesson only when something taught a rule for future books: the user corrected the result, KDP rejected or flagged something this skill missed, or a printed proof showed a problem. Write one dated line with what happened and what to check next time, for example: `2026-12-05: KDP flagged front-cover text 0.1 in from the spine fold; check front and back text against the folds, not only spine text.`
+- Don't save facts about one book (title, page count, file paths), personal details, or anything the user hasn't confirmed. Those belong in the project's own notes.
+- Keep the file under 30 lines. Merge similar lessons, and replace a lesson when a newer one contradicts it.
+- Ask before creating the file the first time. After that, tell the user in one line whenever a lesson is added or removed.
+- If a lesson would help every user of this skill (a KDP rule it doesn't know), suggest proposing it as a change to the skill itself.
+
 ## Inputs
 
 - `interior`: interior PDF path.
