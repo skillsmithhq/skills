@@ -1,6 +1,6 @@
 # Skillsmith · Agent Skills
 
-134 skills for AI coding agents: 117 stack-agnostic engineering skills covering security, data, delivery, reliability, cloud cost, testing, and documentation, each adapting to the conventions of the repository in which it is used, and 17 [Business Intelligence skills](#business-intelligence-skills).
+135 skills for AI coding agents: 118 stack-agnostic engineering skills covering security, data, delivery, reliability, cloud cost, testing, and documentation, each adapting to the conventions of the repository in which it is used, and 17 [Business Intelligence skills](#business-intelligence-skills).
 
 **Browse the engineering skills → [INDEX.md](INDEX.md)**
 
